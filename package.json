@@ -26,5 +26,13 @@
     },
     "dependencies": {
         "rellax": "^1.12.1"
+    },
+    "overrides": {
+        "cross-spawn@^6": "6.0.8",
+        "cross-spawn@^7": "7.1.1",
+        "node-sass": {
+            "cross-spawn": "6.0.8"
+        },
+        "websocket-driver": "0.8.0"
     }
 }
